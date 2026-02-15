@@ -75,7 +75,7 @@ Métricas utilizadas:
 - Análisis de Componentes Principales (PCA)
 - Análisis Factorial Exploratorio
 
----
+
 
 ## 📊 Dataset
 
@@ -93,7 +93,7 @@ El dataset incluye información financiera como:
 - Tipo de propiedad
 - Historial crediticio
 
----
+
 
 ## 🛠️ Tecnologías Utilizadas
 
@@ -104,7 +104,7 @@ El dataset incluye información financiera como:
 - Machine Learning (scikit-learn)
 - Estadística Multivariante
 
----
+
 
 ## 📈 Resultados
 
@@ -118,13 +118,13 @@ El dataset incluye información financiera como:
 
 El estudio demuestra la importancia del control de calidad en sistemas algorítmicos financieros, especialmente en contextos regulados.
 
----
+
 
 ## ⚖️ Marco Regulatorio
 
 El trabajo analiza el impacto de la Directiva (UE) 2023/2225 sobre contratos de crédito al consumo y el RGPD en el uso de modelos automatizados para la evaluación crediticia.
 
----
+
 
 ## 📄 Documento Completo
 
@@ -132,7 +132,6 @@ El documento completo del TFG se encuentra disponible en este repositorio:
 
 👉 `Trabajo de Fin de Grado - AGR.pdf`
 
----
 
 ## 👨‍💼 Sobre el Autor
 
